@@ -26,9 +26,9 @@ The toolset must be built around all three elements of this workflow because eac
 
 # Use Cases
 
+- [Assessment creation](use-cases/assessment-creation)
 - [Lesson planning](use-cases/lesson-planning)
 - [Lesson performance](use-cases/lesson-performance)
-- [Assessment creation](use-cases/assessment-creation)
 - [Assessment reporting](use-cases/assessment-reporting)
 
 # Tooling

@@ -1,4 +1,5 @@
 ###[Home](Home)
+- [Language and Definitions](Language-and-Definitions)
 
 ### Use Cases
 - [Lesson content creation](Lesson-Content-Creation-Use-Cases)

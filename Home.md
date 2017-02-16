@@ -19,6 +19,11 @@ This is my workflow and the workflow of my students.
 
 The toolset must be built around all three elements of this workflow because each of them informs and directly interacts with/modifies the others.
 
+# Terms
+- *Assessment* A collection of assessment items intended to assess the current ability of a student.
+- *Assessment Item* The atomic unit of assessment. This is could be a question, either multiple choice or free form response. It could also be a task such as an oral presentation, video assignment, or other project. Each Assessment Item has a value. The value is the total possible score. Using different scores for each item determines the weight of the item relative to other items on the Assessment. Scores are floating point values (how much of the total possible score).
+- *Lesson* TODO
+
 # Use Cases
 
 - [Lesson planning](use-cases/lesson-planning)

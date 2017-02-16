@@ -1,8 +1,30 @@
-Welcome to the education-platform-prototyping wiki!
+This is a home for note taking, prototyping and testing out ideas related to a framework and set of tools for helping teachers to be more efficient and effective in the classroom.
 
-# Project Rationale & Goals
+# Project Rationale
+
+## Instructionally Agnostic
+
+Many tools for teachers are designed in such a way that the affordances significantly restrict what kinds of interactions, content, activities, etc. are permissible (the features vs products problem). The goal should be to create a set of tools that allow teachers to be effective in any kind of classroom (which is going to change based on their students, the subject area, their pedagogical beliefs, school goals, language, cultural norms, geographical location and so on). 
+
+## Time based
+
+Everything that teachers do is time based. The tool set should be designed around time allocation during the lesson (how much time on x, y, or z? How do I move between activities? What do students do before this and after that? What am I (teacher/student) doing at any given moment?) and should seek to minimize the time necessary to create lesson materials.
+
+## Create > Perform > Assess
+ 
+This is my workflow and the workflow of my students. 
+
+- *For me:* Design lesson and make materials > perform the lesson interactively with the students > assess how the lesson performance went and how effective it was for my students and instructional goals. 
+- *For my students:* Create my plan for the lesson (goal setting) > engage with the activity > measure how I did and what I can do better next time. 
+
+The toolset must be built around all three elements of this workflow because each of them informs and directly interacts with/modifies the others.
 
 # Use Cases
+
+- [Lesson planning](use-cases/lesson-planning)
+- [Lesson performance](use-cases/lesson-performance)
+- [Assessment creation](use-cases/assessment-creation)
+- [Assessment reporting](use-cases/assessment-reporting)
 
 # Tooling
 

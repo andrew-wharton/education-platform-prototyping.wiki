@@ -24,7 +24,7 @@ The toolset must be built around all three elements of this workflow because eac
 - *Assessment Item:* The atomic unit of assessment. This is could be a question, either multiple choice or free form response. It could also be a task such as an oral presentation, video assignment, or other project. Each Assessment Item has a value. The value is the total possible score. Using different scores for each item determines the weight of the item relative to other items on the Assessment. Scores are floating point values (how much of the total possible score).
 - *Lesson* TODO
 
-# [Use Cases](use-cases)
+# Use Cases
 
 - [Lesson content creation](use-cases/lesson-content-creation)
 - [Assessment creation](use-cases/assessment-creation)

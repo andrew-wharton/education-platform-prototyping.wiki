@@ -95,3 +95,6 @@ Could we create a distributed trust network by banking all assessments created b
 # Tooling
 
 # Resources and Prior Art
+
+- [Australian Curriculum](http://www.australiancurriculum.edu.au/)
+- [Scootle](http://www.scootle.edu.au/ec/p/home) - Resources supporting the Australia Curriculum

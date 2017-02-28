@@ -7,7 +7,7 @@ These use cases are related to the creation and modification of Assessment mater
 		0. MCQ should have at leaest 2 answers.
 		0. MCQ should have at least one correct answer.
 		
-	0. Educator should be able to add a MCQ to an Assessment Template.
+	0. Educator should be able to add a MCQ to an Assessment.
 	
 		0. Educator should be able to update the question without modifying the original question.
 			- Note: This should invlove most likely duplicating/cloning the question and editing, not editing in place, with a link back to the parent question, for the ability to pull in changes.

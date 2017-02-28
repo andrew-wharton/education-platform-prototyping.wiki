@@ -1,8 +1,8 @@
 These use cases are related to the creation and modification of Assessment material
 
-0. Educator should be able to create an Assessment Template.
+0. Educator should be able to create an Assessment.
 
-	0. Educator should be able to create an Multiple Choice Question (MCQ).
+	0. Educator should be able to create a Multiple Choice Question (MCQ).
 		0. MCQ should have a question.
 		0. MCQ should have at leaest 2 answers.
 		0. MCQ should have at least one correct answer.
